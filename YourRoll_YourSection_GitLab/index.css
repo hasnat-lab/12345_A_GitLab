@@ -1,0 +1,13 @@
+body {
+    background-color: white;
+}
+h1 {
+    color: blue;
+}
+.card {
+    padding: 20px;
+    border: 1px solid black;
+}
+p {
+    font-size: 18px;
+}
